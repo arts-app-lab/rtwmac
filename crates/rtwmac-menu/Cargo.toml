@@ -1,0 +1,27 @@
+[package]
+name = "rtwmac-menu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "macOS menu bar app for the rtwmac daemon"
+
+[[bin]]
+name = "rtwmac-menu"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+qrcode = { version = "0.14", default-features = false, features = ["image"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+tray-icon = "0.28"
+tao = "0.38"
+objc2 = "0.6"
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["std", "NSString", "NSData", "NSGeometry", "NSObject"] }
+objc2-app-kit = { version = "0.3.2", default-features = false, features = [
+    "std", "NSAlert", "NSApplication", "NSRunningApplication", "NSButton", "NSControl", "NSTextField",
+    "NSSecureTextField", "NSView", "NSResponder", "NSWindow", "NSPanel", "NSImage", "NSImageView",
+    "NSGraphics", "NSCell", "NSImageCell", "NSText", "NSFont",
+] }

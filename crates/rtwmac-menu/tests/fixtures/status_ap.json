@@ -1,0 +1,73 @@
+{
+  "ap": {
+    "bssid": "00:e0:4c:00:00:01",
+    "channel": 36,
+    "clients": [
+      {
+        "aid": 1,
+        "hostname": "iPhone",
+        "ip": "192.168.50.100",
+        "joined": true,
+        "mac": "02:00:00:00:00:58",
+        "power_save": true,
+        "rssi_dbm": -75,
+        "tx_rate": "Vht1ss(2) 80 MHz"
+      }
+    ],
+    "from_host": 71694,
+    "iface": "feth0",
+    "leases": [
+      {
+        "expires_in_s": 42882,
+        "hostname": "iPhone",
+        "ip": "192.168.50.100",
+        "mac": "02:00:00:00:00:58"
+      }
+    ],
+    "ssid": "rtwmac",
+    "to_host": 15156,
+    "uplink": "en0",
+    "usb_errors": 0,
+    "usb_rx_frames": 18850,
+    "usb_tx_frames": 42287,
+    "width_mhz": 80
+  },
+  "ap_config": {
+    "channel": 36,
+    "ssid": "rtwmac",
+    "uplink": "en0"
+  },
+  "config": "/Library/Application Support/rtwmac/config.toml",
+  "dongle": true,
+  "known": [
+    {
+      "priority": 0,
+      "ssid": "MyNetwork"
+    }
+  ],
+  "last_error": null,
+  "log": "/Library/Logs/rtwmac/rtwmac.log",
+  "mode": "ap",
+  "no_net": false,
+  "ok": true,
+  "phase": "ap: running \"rtwmac\"",
+  "pid": 70063,
+  "running": {
+    "mode": "ap",
+    "running_s": 334,
+    "ssid": "rtwmac"
+  },
+  "service": {
+    "dns": [],
+    "iface": "feth60",
+    "ipv4": [],
+    "ipv6": [],
+    "link_active": null,
+    "name": "rtwmac Wi-Fi",
+    "primary_v4": false,
+    "primary_v6": false,
+    "router": null
+  },
+  "target": null,
+  "uptime_s": 4339
+}

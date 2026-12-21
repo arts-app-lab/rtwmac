@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- rtwmac menu bar app. scripts/install-menu.sh copies this into ~/Applications/rtwmac.app
+     and fills in __VERSION__. LSUIElement: status item only, no Dock icon, no main menu. -->
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.arts-app-lab.rtwmac-menu</string>
+	<key>CFBundleName</key>
+	<string>rtwmac</string>
+	<key>CFBundleDisplayName</key>
+	<string>rtwmac</string>
+	<key>CFBundleExecutable</key>
+	<string>rtwmac-menu</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>__VERSION__</string>
+	<key>CFBundleVersion</key>
+	<string>__VERSION__</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSSupportsAutomaticGraphicsSwitching</key>
+	<true/>
+</dict>
+</plist>

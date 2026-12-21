@@ -1,0 +1,21 @@
+[package]
+name = "rtwmacd"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "rtwmac"
+path = "src/main.rs"
+
+[dependencies]
+rtw-usb = { path = "../rtw-usb" }
+wifi-sta = { path = "../wifi-sta" }
+feth-net = { path = "../feth-net" }
+libc = "0.2"
+lan = { path = "../lan" }
+# service mode (daemon, control socket, config)
+nusb = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"

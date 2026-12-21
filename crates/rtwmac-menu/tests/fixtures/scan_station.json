@@ -1,0 +1,49 @@
+{
+  "ok": true,
+  "cached": true,
+  "age_s": 42,
+  "networks": [
+    {
+      "bssid": "a4:2b:b0:11:22:33",
+      "ssid": "MyNetwork",
+      "channel": 149,
+      "rssi": -58,
+      "security": "Wpa2Psk"
+    },
+    {
+      "bssid": "a4:2b:b0:11:22:34",
+      "ssid": "MyNetwork",
+      "channel": 6,
+      "rssi": -49,
+      "security": "Wpa2Psk"
+    },
+    {
+      "bssid": "10:20:30:40:50:60",
+      "ssid": "CoffeeShop",
+      "channel": 11,
+      "rssi": -77,
+      "security": "Open"
+    },
+    {
+      "bssid": "10:20:30:40:50:61",
+      "ssid": "Corp",
+      "channel": 36,
+      "rssi": -66,
+      "security": "Enterprise"
+    },
+    {
+      "bssid": "10:20:30:40:50:62",
+      "ssid": "",
+      "channel": 44,
+      "rssi": -60,
+      "security": "Wpa2Psk"
+    },
+    {
+      "bssid": "10:20:30:40:50:63",
+      "ssid": "Neighbor 5G",
+      "channel": 44,
+      "rssi": -70,
+      "security": "Wpa3Sae"
+    }
+  ]
+}

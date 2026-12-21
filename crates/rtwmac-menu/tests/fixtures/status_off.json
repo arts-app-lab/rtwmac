@@ -1,0 +1,36 @@
+{
+  "ap_config": {
+    "channel": 36,
+    "ssid": "rtwmac",
+    "uplink": "en0"
+  },
+  "config": "/Library/Application Support/rtwmac/config.toml",
+  "dongle": true,
+  "known": [
+    {
+      "priority": 0,
+      "ssid": "MyNetwork"
+    }
+  ],
+  "last_error": null,
+  "log": "/Library/Logs/rtwmac/rtwmac.log",
+  "mode": "off",
+  "no_net": false,
+  "ok": true,
+  "phase": "off",
+  "pid": 70063,
+  "running": null,
+  "service": {
+    "dns": [],
+    "iface": "feth60",
+    "ipv4": [],
+    "ipv6": [],
+    "link_active": null,
+    "name": "rtwmac Wi-Fi",
+    "primary_v4": false,
+    "primary_v6": false,
+    "router": null
+  },
+  "target": null,
+  "uptime_s": 4339
+}

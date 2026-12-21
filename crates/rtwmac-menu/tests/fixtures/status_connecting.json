@@ -1,0 +1,63 @@
+{
+  "ap_config": {
+    "channel": 36,
+    "ssid": "rtwmac",
+    "uplink": "en0"
+  },
+  "config": "/Library/Application Support/rtwmac/config.toml",
+  "dongle": true,
+  "known": [
+    {
+      "priority": 0,
+      "ssid": "MyNetwork"
+    }
+  ],
+  "last_error": null,
+  "log": "/Library/Logs/rtwmac/rtwmac.log",
+  "mode": "station",
+  "no_net": false,
+  "ok": true,
+  "phase": "station: connecting to \"MyNetwork\"",
+  "pid": 70063,
+  "running": {
+    "mode": "station",
+    "running_s": 812,
+    "ssid": "MyNetwork"
+  },
+  "service": {
+    "dns": [
+      "192.168.1.1"
+    ],
+    "iface": "feth60",
+    "ipv4": [
+      "192.168.1.57"
+    ],
+    "ipv6": [],
+    "link_active": true,
+    "name": "rtwmac Wi-Fi",
+    "primary_v4": true,
+    "primary_v6": false,
+    "router": "192.168.1.1"
+  },
+  "station": {
+    "bssid": "a4:2b:b0:11:22:33",
+    "channel": 149,
+    "eth_in": 123456,
+    "eth_out": 65432,
+    "iface": "feth60",
+    "ip": null,
+    "link_change_s": 800,
+    "link_up": false,
+    "link_up_s": null,
+    "rssi_dbm": -58,
+    "ssid": "MyNetwork",
+    "state": "Associated",
+    "tx_rate": null,
+    "usb_errors": 0,
+    "usb_rx_frames": 99887,
+    "usb_tx_frames": 55443,
+    "width_mhz": 80
+  },
+  "target": null,
+  "uptime_s": 4339
+}

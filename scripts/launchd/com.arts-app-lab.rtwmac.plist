@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- rtwmac Wi-Fi daemon. Installed by scripts/install.sh to /Library/LaunchDaemons. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.arts-app-lab.rtwmac</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/local/bin/rtwmac</string>
+		<string>daemon</string>
+		<string>--log</string>
+		<string>/Library/Logs/rtwmac/rtwmac.log</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<!-- restart at most every 10 s if it crashes (the daemon itself retries with backoff) -->
+	<key>ThrottleInterval</key>
+	<integer>10</integer>
+	<!-- SIGTERM: deauth + feth/pf/forwarding teardown take well under a second -->
+	<key>ExitTimeOut</key>
+	<integer>20</integer>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>Umask</key>
+	<integer>18</integer>
+	<!-- only what is written before the daemon opens its own (rotated) log -->
+	<key>StandardOutPath</key>
+	<string>/Library/Logs/rtwmac/launchd.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Library/Logs/rtwmac/launchd.log</string>
+</dict>
+</plist>

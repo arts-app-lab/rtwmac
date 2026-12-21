@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+members = ["crates/rtw-usb", "crates/wifi-sta", "crates/feth-net", "crates/rtwmacd", "crates/lan", "crates/rtwmac-menu"]
+
+[workspace.package]
+edition = "2024"
+license = "BSD-3-Clause"
+version = "0.1.0"
+
+[profile.dev]
+debug = "line-tables-only"
